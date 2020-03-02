@@ -10,20 +10,27 @@ User stories
 
 
 Sprint planning meeting:
+
 date:26 february 2020
 
 1.Sign up
+
 2.Login
+
 3.add books
+
 4.search books
 
 Backlog refinement meeting:
+
 refer to taiga
 
 Daily SCRUM meetings:
+
 refer to taiga
 
 Retrospective meeting:
+
 we checked if everyone managed to complete every task they were assigned,and if not we updated the backlog refinement and made it a priority for the next meeting.we updated our weekly schedule to meet more frequently and came to a conclusion that we need more understanding of moodle..lastly the scrum master allocated more tasks. 
 
 
